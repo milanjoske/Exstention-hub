@@ -1,1 +1,1 @@
-Ai exstention made by joske
+Exstention hub for cool exstentions! Made by joske
